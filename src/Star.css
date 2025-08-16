@@ -1,0 +1,11 @@
+.Star{
+    position: absolute;
+    cursor: pointer;
+    user-select: none;
+}
+
+.Star:focus {
+    outline: none; 
+    box-shadow: inset 0 0 30px yellow;
+    border-radius: 40%;
+}
